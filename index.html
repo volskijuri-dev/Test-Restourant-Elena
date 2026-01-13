@@ -1,0 +1,421 @@
+<html>
+<div class="überschrift">
+	<h1>!RESTAURANT ELENA!</h1>
+</div>
+
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<title>Unser Restaurant</title>
+
+	<style>
+		html {
+			scroll-behavior: smooth;
+		}
+
+
+		.überschrift {
+			color: white;
+			animation-name: springy-text;
+			animation-duration: 8s;
+			animation-timing-function: ease;
+			animation-delay: 0.3s;
+			animation-iteration-count: 1;
+			animation-direction: normal;
+			animation-fill-mode: forwards;
+			text-align: center;
+			font-family: 'Open Sans', sans-serif;
+		}
+
+		@keyframes springy-text {
+
+			10% {
+				letter-spacing: 0.5em;
+				color: white;
+			}
+
+			50% {
+				letter-spacing: 0.8em;
+				color: #21a33d;
+			}
+
+			100% {
+				letter-spacing: 1.5em;
+				color: #FF3399;
+			}
+		}
+
+		.myBody {
+			background-color: #42d7f5;
+			font-family: 'Open Sans', sans-serif;
+		}
+
+		img {
+			border-radius: 12%;
+			height: 165px;
+			width: 225px;
+			object-fit: cover;
+		}
+
+		.aot-image {
+			width: 100%;
+			margin-bottom: 24px;
+		}
+
+		.pacifico {
+			font-family: pacifico;
+		}
+
+		.main-container {
+			background-color: #7542f5;
+			color: #f57d05;
+			margin-bottom: 24px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			flex-direction: column;
+			font-weight: bold;
+		}
+
+		.öfnunngszeiten {
+			padding-left: 100px;
+			color: #b30729;
+			margin-bottom: 24px;
+		}
+
+		.nachtisch {
+			padding-left: 100px;
+			color: #b30729;
+			text-decoration: underline;
+			margin-bottom: 50px;
+			display: flex;
+			align-items: self-end;
+			justify-content: space-around;
+			text-decoration: underline;
+			flex-direction: row-reverse;
+		}
+
+		.getränke {
+			font-family: 'Open Sans', sans-serif;
+			padding-left: 100px;
+			color: #b30729;
+			text-decoration: underline;
+			display: flex;
+			align-items: self-end;
+			justify-content: space-around;
+			flex-direction: row-reverse;
+			margin-bottom: 50px;
+		}
+
+		.tageskarte {
+			font-family: 'Open Sans', sans-serif;
+			padding-left: 100px;
+			color: #b30729;
+			text-decoration: underline;
+			display: flex;
+			align-items: self-end;
+			justify-content: space-around;
+			flex-direction: row-reverse;
+			margin-bottom: 50px;
+		}
+
+		.download {
+			padding-left: 100px;
+			color: #b30729;
+			margin-bottom: 24px;
+		}
+
+		.adresse {
+			padding-left: 100px;
+			color: #b30729;
+			margin-bottom: 24px;
+		}
+
+		.kontakt {
+			padding-left: 100px;
+			color: #b30729;
+			margin-bottom: 24px;
+		}
+
+		.footer {
+			background-color: #0cfae2;
+			color: red;
+			padding: 30px;
+			display: flex;
+			align-items: center;
+			justify-content: space-evenly;
+			margin-bottom: 0;
+		}
+
+		.footer-link {
+			padding-left: 30px;
+			color: red;
+			text-decoration: none;
+			cursor: pointer;
+		}
+
+		.footer-link:hover {
+			text-decoration: underline;
+			color: orange;
+		}
+
+		.menu {
+			position: absolute;
+			top: 140px;
+			right: 100px;
+		}
+
+		.menu a {
+			color: white;
+			text-decoration: none;
+			font-weight: 600;
+			margin-left: 36px;
+		}
+
+		.menu a:hover {
+			color: #f50525;
+		}
+
+		.order-btn {
+			background-color: #f5dd05;
+			padding: 8px;
+		}
+	</style>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="myBody">
+
+
+	<img class="aot-image" src="./img/aot.jpg">
+	<div class="main-container">
+		<h1>Herzlich willkommen</h1>
+		Hier finden Sie einen Überblick über unsere Speisen.
+	</div>
+
+	<div class="menu">
+		<a class="order-btn" href="#contact">KONTAKT</a>
+		<a class="order-btn" href="#contact">RESERVIEREN</a>
+		<a class="order-btn" href="">ONLINE BESTELLEN</a>
+		<a class="order-btn" href="#anfahrt">ANFAHRT</a>
+	</div>
+
+	<div class="tageskarte">
+		<div>
+			<img class="spätzle-image" src="./img/spätzle.jpg">
+		</div>
+		<div>
+			<img class="kartoffelsalat-image" src="./img/kartoffelsalat.jpg">
+		</div>
+		<div>
+			<img class="gulaschsuppe-image" src="./img/gulaschsuppe.jpg">
+		</div>
+		<div>
+			<img class="karamelleis-image" src="./img/karamelleis.jpg">
+		</div>
+		<div>
+			<h2 class="pacifico">Tageskarte</h2>
+
+			<table>
+
+				<tr>
+					<td>1</td>
+					<td>Spätzle mit Salat</td>
+					<td>8,00 €</td>
+
+				</tr>
+
+				<tr>
+					<td>2</td>
+					<td>Gulaschsuppe</td>
+					<td>10,99 €</td>
+
+				</tr>
+
+				<tr>
+					<td>3</td>
+					<td>Kartoffelsalat</td>
+					<td>5,99 €</td>
+				</tr>
+
+				<tr>
+					<td>4</td>
+					<td>Karamell Eis</td>
+					<td>2,99 €</td>
+				</tr>
+
+			</table>
+		</div>
+	</div>
+
+	<div class="nachtisch">
+		<div>
+			<img class="tiramisu-image" src="./img/tiramisu.jpg">
+		</div>
+		<div>
+			<img class="donats-image" src="./img/donats.jpg">
+		</div>
+		<div>
+			<img class="käsekuchen-image" src="./img/käsekuchen.jpg">
+		</div>
+		<div>
+			<img class="obstteller-image" src="./img/obstteller.jpg">
+		</div>
+		<div>
+			<h2 class="pacifico">Nachtisch</h2>
+
+			<table>
+				<tr>
+					<td>1 -</td>
+					<td>Tiramisu</td>
+					<td>4,99 €</td>
+				</tr>
+
+				<tr>
+					<td>2 -</td>
+					<td>Eis mit Kirschen</td>
+					<td>5,00 €</td>
+				</tr>
+
+				<tr>
+					<td>3 -</td>
+					<td>Donats</td>
+					<td>3,50 €</td>
+				</tr>
+
+				<tr>
+					<td>4 -</td>
+					<td>Käsekuchen</td>
+					<td>7,00 €</td>
+				</tr>
+
+				<tr>
+					<td>5 -</td>
+					<td>Obstteller</td>
+					<td>6,50 €</td>
+				</tr>
+
+			</table>
+		</div>
+	</div>
+
+	<div class="getränke">
+		<div>
+			<img class="fanta-image" src="./img/fanta.jpg">
+		</div>
+		<div>
+			<img class="cafe weis-image" src="./img/cafe weis.jpg">
+		</div>
+		<div>
+			<img class="bier-image" src="./img/bier.jpg">
+		</div>
+		<div>
+			<img class="glass wein-image" src="./img/glass wein.jpg">
+		</div>
+		<div>
+			<h2 class="pacifico">Getränke</h2>
+
+			<table>
+				<tr>
+					<td>1 -</td>
+					<td>Fanta</td>
+					<td>1,99 €</td>
+				</tr>
+				<tr>
+					<td>2 -</td>
+					<td>Caffe Weis</td>
+					<td>1,00 €</td>
+				</tr>
+				<tr>
+					<td>3 -</td>
+					<td>Bier 0,5 Helles</td>
+					<td>3,50 €</td>
+				</tr>
+				<tr>
+					<td>4 -</td>
+					<td>Glass Wein</td>
+					<td>2,00 €</td>
+				</tr>
+
+				<tr>
+					<td>5 -</td>
+					<td>Wasser</td>
+					<td>1,50 €</td>
+				</tr>
+			</table>
+		</div>
+	</div>
+	<br>
+	<br>
+	<div class="tageskarte">
+	</div>
+
+	<div class="download">
+		<h2>Hier können Sie die tageskarte <a href="./downloads/tageskarte.pdf" target="_blank">herunterladen</a>.</h2>
+	</div>
+
+	<div class="öfnunngszeiten">
+		<h2 class="pacifico">Unsere Öfnungszeiten</h2>
+
+		<table>
+			<tr>
+				<td>Mo - Fr:</td>
+				<td>12:00 - 23:00 Uhr</td>
+			</tr>
+
+			<tr>
+				<td>Sa:</td>
+				<td>11:00 - 24:00 Uhr</td>
+			</tr>
+
+			<tr>
+				<td>So:</td>
+				<td>11:00 - 24:00 Uhr</td>
+			</tr>
+
+		</table>
+	</div>
+
+	<div class="adresse" id="anfahrt">
+		<h2 class="pacifico">So finden Sie uns!</h2>
+		Obereschacher Str. 12, 88214 Ravensburg
+	</div>
+	<br>
+
+	<iframe
+		src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2683.605595724295!2d9.592105176670898!3d47.73090347938515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ba91d74df908b%3A0x320c4c90a456e83b!2sObereschacher%20Str.%2C%2088214%20Ravensburg!5e0!3m2!1sde!2sde!4v1736453499703!5m2!1sde!2sde"
+		width="100%" height="400" style="border:5;" allowfullscreen="" loading="lazy"
+		referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+	<div class="kontakt" id="contact">
+		<h2 class="pacifico">Unsere Kontaktdaten</h2>
+		Telefon: <a href="tel:015208308650">015208308650</a><br>
+		E-Mail: <a href="mailto:volskijuri@gmail.com">volskijuri@gmail.com</a>
+	</div>
+	<br>
+	<br>
+
+
+	<div class="container footer">
+		<div>
+			<h2>Restaurant Elena GmbH</2>
+		</div>
+		<div>
+			<a href="impressum.html" class="footer-link">Imressum</a>
+			<a href="datenschutz.html" class="footer-link">Datenschutz</a>
+			<a href="agb.html" class="footer-link">AGB</a>
+
+		</div>
+	</div>
+
+</body>
+
+</html>
